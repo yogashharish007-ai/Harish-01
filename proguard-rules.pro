@@ -1,0 +1,2 @@
+-keep class com.memorypuzzle.autosolver.service.** { *; }
+-keep class com.memorypuzzle.autosolver.model.** { *; }

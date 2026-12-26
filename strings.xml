@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Memory Puzzle Auto Solver</string>
+    <string name="accessibility_service_label">Memory Puzzle Auto Solver Tapper</string>
+    <string name="accessibility_service_description">Educational automation service that performs timed screen taps exclusively on detected card coordinates when the user starts the memory puzzle solver.</string>
+    <string name="capture_notification_channel">Screen Capture Service</string>
+    <string name="capture_notification_title">Memory Puzzle Auto Solver</string>
+    <string name="capture_notification_text">Screen capture active for offline card detection. Tap Stop to end.</string>
+    <string name="ethical_notice">Educational use only. Run exclusively on the built-in Practice Board or permitted offline puzzle games.</string>
+</resources>
